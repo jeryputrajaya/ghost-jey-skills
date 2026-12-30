@@ -1,10 +1,10 @@
 # GHOST JEY — Skill Collection Backup
 
-A complete backup of the 205 custom skills installed for **GHOST JEY**, the personal AI assistant of [Jery Putra Jaya](https://github.com/jeryputrajaya), backed up on 2026-12-30.
+A complete backup of the 225 custom skills installed for **GHOST JEY**, the personal AI assistant of [Jery Putra Jaya](https://github.com/jeryputrajaya), backed up on 2026-12-30.
 
 ## Contents
 
-- `semua-skill-ghost-jey.zip` — all 205 skills (234 MB), ready to restore into `~/workspace/custom-skills/`
+- `semua-skill-ghost-jey.zip` — all 225 skills (330 MB), ready to restore into `~/workspace/custom-skills/`
 - `DAFTAR-SKILL.md` — full index of every skill with its description
 
 ## Highlights
@@ -28,7 +28,7 @@ Skills land in `custom-skills/`, one folder per skill, each with its own `SKILL.
 - Third-party skills keep their original licenses inside each folder.
 - Scripts from external repositories are never run during installation; they are read first and only used with the owner's approval.
 
-The ZIP is split into three parts for GitHub's file-size limit. Rejoin before unzipping:
+The ZIP is split into eight parts for GitHub's file-size limit. Rejoin before unzipping:
 
 ```sh
 cat semua-skill-ghost-jey.zip.part-* > semua-skill-ghost-jey.zip
